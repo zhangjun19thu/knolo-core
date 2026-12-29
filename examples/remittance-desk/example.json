@@ -1,0 +1,19 @@
+{
+  "currency": "USD",
+  "invoices": [
+    { "id": "I8", "owner": "Maple", "cents": 5640 },
+    { "id": "I9", "owner": "Maple", "cents": 3860 },
+    { "id": "I10", "owner": "Coral", "cents": 5000 }
+  ],
+  "payments": [
+    { "id": "R10", "owner": "Maple", "cents": 7400 },
+    { "id": "R11", "owner": "Maple", "cents": 3300 },
+    { "id": "R12", "owner": "Coral", "cents": 3800 }
+  ],
+  "applications": [
+    { "id": "A1", "payment": "R10", "invoice": "I8", "cents": 5640 },
+    { "id": "A2", "payment": "R10", "invoice": "I9", "cents": 1760 },
+    { "id": "A3", "payment": "R11", "invoice": "I9", "cents": 2100 },
+    { "id": "A4", "payment": "R12", "invoice": "I10", "cents": 3800 }
+  ]
+}
